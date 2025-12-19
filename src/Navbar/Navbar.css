@@ -1,0 +1,61 @@
+.search{
+    width: 30px;
+         filter: brightness(0) invert(1);
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:15px 0 ;
+}
+.nav{
+    background: rgb(47, 23, 23);
+
+}
+.container{
+
+    width: 80%;
+    margin: 0 auto;
+}
+.logo{
+    color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+}
+.logo span{
+    color: rgb(239, 41, 41);
+}
+.links{
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    
+}
+.links a{
+    font-size: 22px;
+    color: rgb(187, 178, 178);
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+.nuqtalar{
+    width: 30px;
+    filter: brightness(0) invert(1);
+
+}
+.right{
+    display: flex;
+    gap: 35px;
+}
+
+.btn{
+    width: 120px;
+    font-size: 18px;
+    padding: 10px 8px;
+    box-shadow: 0 0 8px pink;
+    background-color: rgb(228, 26, 56);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    outline: none;
+}

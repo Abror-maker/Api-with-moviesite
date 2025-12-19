@@ -1,0 +1,33 @@
+.footer{
+    width: 100%;
+    padding: 35px 0;
+    border-top: 5px solid rgb(236, 121, 141) ;
+    box-shadow: 0 0 10px rgb(255, 82, 111) ;
+    background: rgb(47, 23, 23);
+}
+.main{
+    width: 80%;
+    margin: 0 auto;
+}
+.categories{
+    padding-top: 25px;
+    display: flex;
+    gap: 25px;
+    font-size: 18px;
+    font-family: sans-serif;
+}
+.main h1{
+    color: white;
+    font-size: 40px;
+}
+.categories a{
+    color: grey;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: 0.5s all;
+}
+
+
+.categories a:hover{
+    color:rgb(187, 178, 178) ;
+}
